@@ -1,0 +1,51 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+ציפורניים מנייר לילדים, צמידים קסומים וסליים מדהים — הכל בעבודת יד עם אהבה! הצטרפי לקהילה הכי כיפית לבנות ובני נוער וגלי עולם של יצירה וסטייל.
+
+### מוצרים ומחירים
+https://example.com/products-prices
+ציפורניים מנייר לילדים, צמידים בעבודת יד לבני נוער, סליים וציורים על ציפורניים — כולם במחירים שווים! בדקי את הקטלוג המלא ומצאי את האקססוריז שחיכית לו.
+
+### מבצעי יום שישי והגרלות
+https://example.com/friday-sales-giveaway
+כל יום שישי מחכים לך מבצעים מטורפים וגם הגרלה שבועית — 10 ילדים זוכים בעסקאות ובצעצוע סקווישי! שלחי הודעה, הירשמי לגרלה ואולי את הזוכה הבאה.
+
+### אודות היוצר
+https://example.com/about
+חנות מוצרי יופי בעבודת יד שנולדה מתשוקה אמיתית ליצירה! גלי את הסיפור של היוצרת הצעירה שמאחורי הציפורניים מנייר, הצמידים והסליים שכולן מתאהבות בהם.
+
+### צור קשר
+https://example.com/contact
+רוצה להזמין צמידים בעבודת יד לבני נוער, ציורים על ציפורניים או סליים מיוחד? צרי קשר עכשיו ונבנה יחד בדיוק מה שחלמת — מענה מהיר ואישי מובטח!
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
